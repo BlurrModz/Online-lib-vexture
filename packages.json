@@ -31,9 +31,9 @@
     "branch": "nl.noio.kingdom",
     "path": "kingdom.so",
     "file": "kingdom.so",
-    "sha256": "044e6d876f00d5264aa6ae130e71bbf6ac6895fed9644c27258b642cd4909463",
-    "size": 3424112,
-    "updated_at": "2026-10-21T13:27:03+00:00"
+    "sha256": "dcda14e538f8fa34fe825a1b670a72e41428e8e1ec2d8de5b2c00ef7fda015c6",
+    "size": 3432240,
+    "updated_at": "2026-11-29T19:56:54+00:00"
   },
   "com.ea.gp.pvzheroes": {
     "branch": "com.ea.gp.pvzheroes",
