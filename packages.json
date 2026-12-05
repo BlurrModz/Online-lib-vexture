@@ -3,9 +3,9 @@
     "branch": "com.innersloth.spacemafia",
     "path": "amongus.so",
     "file": "amongus.so",
-    "sha256": "8f9e268780ca8ddfedf52fb242e60874eb6c5a69ecac8edcad9daa14cf267d78",
-    "size": 3918504,
-    "updated_at": "2026-12-05T15:02:46+00:00"
+    "sha256": "c8a0cccc97397dfe1deff92b6491073dc2db91cddff7638d7443d5d242dc8ab5",
+    "size": 3917544,
+    "updated_at": "2026-12-05T15:30:33+00:00"
   },
   "com.google.android.play.games": {
     "branch": "com.google.android.play.games",
