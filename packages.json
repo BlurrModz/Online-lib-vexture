@@ -42,5 +42,13 @@
     "sha256": "8155d3aa8febb94afeebd097b7f0316a2ed9aa97352df14040f1b622f0e676cb",
     "size": 3637728,
     "updated_at": "2026-11-24T16:59:35+00:00"
+  },
+  "com.epicoro.castleclashers": {
+    "branch": "com.epicoro.castleclashers",
+    "path": "castlebuster.so",
+    "file": "castlebuster.so",
+    "sha256": "18c1f8017ec1bb5b1137f7bf11fe5cfb3417c35c34e0dbdeb6d399f81b91a72f",
+    "size": 3437520,
+    "updated_at": "2026-12-16T12:19:58+00:00"
   }
 }
